@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./ashan-induranga.jpg" alt="Portrait of Ashan Induranga" width="176" />
   <h1>Ashan Induranga</h1>
   <p><strong>CSE student · Aspiring software developer · Open to internships</strong></p>
   <p>Curious about building useful software and learning through hands-on projects.</p>
