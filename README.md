@@ -26,9 +26,9 @@ I’m based in Sri Lanka and currently looking for a software development intern
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/koshikafernando25-web/low-cost-water-monitor">Low-cost water monitor</a></h3>
-      <p>A low-cost water quality sensing project covering pH, turbidity, and TDS.</p>
-      <sub>C++ · Sensors · Monitoring</sub>
+      <h3><a href="https://github.com/Ashanvfx/Smart-Traffic-Junction-Controller">Smart Traffic Junction Controller</a></h3>
+      <p>An Arduino Uno and AVR Assembly project for four-way traffic signals, pedestrian crossing, and automatic night mode.</p>
+      <sub>Arduino · AVR Assembly · Embedded systems</sub>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Nexus-Systems-Lab/STM32-Micromouse-Robot">STM32 Micromouse Robot</a></h3>
@@ -36,9 +36,9 @@ I’m based in Sri Lanka and currently looking for a software development intern
       <sub>STM32 · Embedded systems · Robotics</sub>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Nexus-Systems-Lab/LTSpice-BJT-Amplifier">BJT amplifier in LTspice</a></h3>
-      <p>A multi-stage amplifier circuit with active high-pass and low-pass filters.</p>
-      <sub>LTspice · Analog electronics</sub>
+      <h3><a href="https://github.com/tharakahush/self_balancing_mobile_platform">Self-Balancing Mobile Platform</a></h3>
+      <p>A collaborative project focused on a self-balancing mobile platform.</p>
+      <sub>Collaboration · Robotics · Embedded systems</sub>
     </td>
   </tr>
 </table>
