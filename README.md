@@ -36,8 +36,8 @@ I’m based in Sri Lanka and currently looking for a software development intern
       <sub>STM32 · Embedded systems · Robotics</sub>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tharakahush/self_balancing_mobile_platform">Self-Balancing Mobile Platform</a></h3>
-      <p>A collaborative project focused on a self-balancing mobile platform.</p>
+      <h3><a href="https://github.com/dulwandahan/PID-Controlled-Self-Balancing-Robot">PID-Controlled Self-Balancing Robot</a></h3>
+      <p>A collaborative project focused on a PID-controlled self-balancing robot.</p>
       <sub>Collaboration · Robotics · Embedded systems</sub>
     </td>
   </tr>
