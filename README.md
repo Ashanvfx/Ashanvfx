@@ -2,7 +2,7 @@
   <table width="100%">
     <tr>
       <td width="68%" valign="middle">
-        <p><sub>INTERNSHIP PROFILE · SRI LANKA</sub></p>
+        <p><sub>SRI LANKA</sub></p>
         <h1>Ashan Induranga</h1>
         <p><strong>Software Development Internship Candidate</strong></p>
         <p>Curious builder interested in practical software, embedded systems, and electronics. I value steady learning, clear communication, and thoughtful engineering.</p>
@@ -17,9 +17,7 @@
 
 ---
 
-## About me
 
-I’m based in Sri Lanka and currently looking for a software development internship where I can contribute to real projects and keep growing through feedback.
 
 ## Project highlights
 
